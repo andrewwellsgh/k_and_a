@@ -57,8 +57,8 @@ $documentRoot = $_SERVER['DOCUMENT_ROOT'];
 
 					<div id="contactDetails">
 						<p>
-						Tel: 01323 325566 or 07834 170928<br>
-						Email: kahairandbeauty@gmail.com
+						Tel: xxxxx xxxxxx or xxxxx xxxxxx<br>
+						Email: x@x.com
 						</p>
 
 					</div>
@@ -666,9 +666,9 @@ $documentRoot = $_SERVER['DOCUMENT_ROOT'];
 							56 Susans Road<br>									BN21 3TG<br>
 							Eastbourne<br><br>
 							</p>
-							<p>Tel: 01323 325566<br>
-                                Mobile: 07834 170928<br>
-							Email: kahairandbeauty@gmail.com
+							<p>Tel: xxxxx xxxxxx<br>
+                                Mobile: xxxxx xxxxxx<br>
+							Email: x@x.xxx
                                 
 							</p>
 
